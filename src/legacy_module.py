@@ -65,5 +65,3 @@ def long_function(a: float, b: float, c: float, d: float, e: float) -> float:
     print("The total value is calculated as the sum of all five input parameters")
     print(f"The total is {total}")
     return total
-
-print("1234567890 1234567890 1234567890 1234567890 1234567890 1234567890 1234567890 1234567890 1234567890")
